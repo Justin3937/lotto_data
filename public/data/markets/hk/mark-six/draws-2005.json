@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T16:51:11.689Z",
+  "generatedAt": "2026-11-28T22:46:38.584Z",
   "marketId": "HK",
   "gameId": "mark_six",
   "year": "2005",
@@ -2346,7 +2346,7 @@
     },
     "seed": {
       "ok": true,
-      "drawCount": 4412
+      "drawCount": 4413
     },
     "merged": {
       "totalDrawCount": 4413
