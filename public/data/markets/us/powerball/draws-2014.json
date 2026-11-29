@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T12:23:43.677Z",
+  "generatedAt": "2026-11-29T13:18:59.493Z",
   "marketId": "US",
   "gameId": "powerball",
   "year": "2014",
@@ -1796,7 +1796,7 @@
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2030,
+      "drawCount": 2031,
       "error": null
     },
     "unofficialBackup": {
@@ -1806,10 +1806,10 @@
     },
     "seed": {
       "ok": true,
-      "drawCount": 2028
+      "drawCount": 2030
     },
     "merged": {
-      "totalDrawCount": 2030
+      "totalDrawCount": 2031
     }
   }
 }
