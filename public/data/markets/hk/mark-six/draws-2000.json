@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T21:43:55.019Z",
+  "generatedAt": "2026-12-05T22:17:27.374Z",
   "marketId": "HK",
   "gameId": "mark_six",
   "year": "2000",
@@ -1691,7 +1691,7 @@
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 125,
+      "drawCount": 128,
       "error": null
     },
     "unofficialBackup": {
@@ -1704,7 +1704,7 @@
       "drawCount": 4413
     },
     "merged": {
-      "totalDrawCount": 4413
+      "totalDrawCount": 4416
     }
   }
 }

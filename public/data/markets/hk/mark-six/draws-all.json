@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T21:43:55.019Z",
+  "generatedAt": "2026-12-05T22:17:27.374Z",
   "marketId": "HK",
   "gameId": "mark_six",
-  "totalDrawCount": 4413,
+  "totalDrawCount": 4416,
   "draws": [
     {
       "drawId": "93/001",
@@ -66574,13 +66574,67 @@
       ],
       "status": "official",
       "verificationStatus": "official"
+    },
+    {
+      "drawId": "2026126N",
+      "drawDate": "2026-12-01",
+      "numbers": [
+        9,
+        25,
+        33,
+        38,
+        42,
+        49
+      ],
+      "specialNumber": 11,
+      "specialNumbers": [
+        11
+      ],
+      "status": "official",
+      "verificationStatus": "official"
+    },
+    {
+      "drawId": "2026127N",
+      "drawDate": "2026-12-03",
+      "numbers": [
+        1,
+        2,
+        3,
+        6,
+        10,
+        17
+      ],
+      "specialNumber": 46,
+      "specialNumbers": [
+        46
+      ],
+      "status": "official",
+      "verificationStatus": "official"
+    },
+    {
+      "drawId": "2026128N",
+      "drawDate": "2026-12-05",
+      "numbers": [
+        15,
+        23,
+        25,
+        28,
+        39,
+        40
+      ],
+      "specialNumber": 29,
+      "specialNumbers": [
+        29
+      ],
+      "status": "official",
+      "verificationStatus": "official"
     }
   ],
   "verificationStatus": "official_with_fallback_history",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 125,
+      "drawCount": 128,
       "error": null
     },
     "unofficialBackup": {
@@ -66593,7 +66647,7 @@
       "drawCount": 4413
     },
     "merged": {
-      "totalDrawCount": 4413
+      "totalDrawCount": 4416
     }
   }
 }
