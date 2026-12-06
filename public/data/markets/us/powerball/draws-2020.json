@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T06:48:44.372Z",
+  "generatedAt": "2026-12-06T11:59:38.439Z",
   "marketId": "US",
   "gameId": "powerball",
   "year": "2020",
@@ -1796,7 +1796,7 @@
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2031,
+      "drawCount": 2034,
       "error": null
     },
     "unofficialBackup": {
@@ -1809,7 +1809,7 @@
       "drawCount": 2031
     },
     "merged": {
-      "totalDrawCount": 2031
+      "totalDrawCount": 2034
     }
   }
 }
