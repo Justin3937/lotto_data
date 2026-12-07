@@ -1,63 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T15:20:13.094Z",
+  "generatedAt": "2026-12-07T13:13:34.927Z",
   "marketId": "JP",
   "gameId": "loto6_jp",
   "latestDraw": {
-    "drawId": "2159",
-    "drawDate": "2026-11-30",
+    "drawId": "2161",
+    "drawDate": "2026-12-07",
     "numbers": [
-      24,
-      32,
-      33,
-      34,
-      36,
-      40
+      3,
+      9,
+      13,
+      21,
+      40,
+      41
     ],
-    "specialNumber": 43,
+    "specialNumber": 18,
     "specialNumbers": [
-      43
+      18
     ],
     "status": "official",
     "verificationStatus": "official"
   },
   "recentDraws": [
-    {
-      "drawId": "2140",
-      "drawDate": "2026-09-24",
-      "numbers": [
-        4,
-        10,
-        11,
-        19,
-        21,
-        33
-      ],
-      "specialNumber": 30,
-      "specialNumbers": [
-        30
-      ],
-      "status": "official",
-      "verificationStatus": "official"
-    },
-    {
-      "drawId": "2141",
-      "drawDate": "2026-09-28",
-      "numbers": [
-        14,
-        15,
-        22,
-        32,
-        37,
-        41
-      ],
-      "specialNumber": 1,
-      "specialNumbers": [
-        1
-      ],
-      "status": "official",
-      "verificationStatus": "official"
-    },
     {
       "drawId": "2142",
       "drawDate": "2026-10-01",
@@ -381,13 +345,49 @@
       ],
       "status": "official",
       "verificationStatus": "official"
+    },
+    {
+      "drawId": "2160",
+      "drawDate": "2026-12-03",
+      "numbers": [
+        3,
+        13,
+        14,
+        23,
+        30,
+        35
+      ],
+      "specialNumber": 31,
+      "specialNumbers": [
+        31
+      ],
+      "status": "official",
+      "verificationStatus": "official"
+    },
+    {
+      "drawId": "2161",
+      "drawDate": "2026-12-07",
+      "numbers": [
+        3,
+        9,
+        13,
+        21,
+        40,
+        41
+      ],
+      "specialNumber": 18,
+      "specialNumbers": [
+        18
+      ],
+      "status": "official",
+      "verificationStatus": "official"
     }
   ],
   "verificationStatus": "official",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2159,
+      "drawCount": 2161,
       "error": null
     },
     "unofficialBackup": {
@@ -397,10 +397,10 @@
     },
     "seed": {
       "ok": true,
-      "drawCount": 2158
+      "drawCount": 2159
     },
     "merged": {
-      "totalDrawCount": 2159
+      "totalDrawCount": 2161
     }
   }
 }
