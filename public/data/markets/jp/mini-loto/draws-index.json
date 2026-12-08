@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-24T15:50:12.139Z",
+  "generatedAt": "2026-12-08T14:18:36.042Z",
   "marketId": "JP",
   "gameId": "mini_loto",
-  "totalDrawCount": 1414,
-  "latestDrawId": "1414",
-  "latestDrawDate": "2026-11-24",
+  "totalDrawCount": 1416,
+  "latestDrawId": "1416",
+  "latestDrawDate": "2026-12-08",
   "years": [
     {
       "year": "1999",
@@ -198,9 +198,9 @@
     },
     {
       "year": "2026",
-      "drawCount": 47,
+      "drawCount": 49,
       "firstDrawDate": "2026-01-06",
-      "latestDrawDate": "2026-11-24",
+      "latestDrawDate": "2026-12-08",
       "path": "markets/jp/mini-loto/draws-2026.json"
     }
   ],
@@ -208,7 +208,7 @@
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 1414,
+      "drawCount": 1416,
       "error": null
     },
     "unofficialBackup": {
@@ -218,10 +218,10 @@
     },
     "seed": {
       "ok": true,
-      "drawCount": 1413
+      "drawCount": 1414
     },
     "merged": {
-      "totalDrawCount": 1414
+      "totalDrawCount": 1416
     }
   }
 }

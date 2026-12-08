@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-24T15:50:12.139Z",
+  "generatedAt": "2026-12-08T14:18:36.042Z",
   "marketId": "JP",
   "gameId": "mini_loto",
-  "totalDrawCount": 1414,
+  "totalDrawCount": 1416,
   "draws": [
     {
       "drawId": "1",
@@ -24042,13 +24042,47 @@
       ],
       "status": "official",
       "verificationStatus": "official"
+    },
+    {
+      "drawId": "1415",
+      "drawDate": "2026-12-01",
+      "numbers": [
+        13,
+        14,
+        22,
+        24,
+        31
+      ],
+      "specialNumber": 30,
+      "specialNumbers": [
+        30
+      ],
+      "status": "official",
+      "verificationStatus": "official"
+    },
+    {
+      "drawId": "1416",
+      "drawDate": "2026-12-08",
+      "numbers": [
+        11,
+        13,
+        17,
+        25,
+        26
+      ],
+      "specialNumber": 20,
+      "specialNumbers": [
+        20
+      ],
+      "status": "official",
+      "verificationStatus": "official"
     }
   ],
   "verificationStatus": "official",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 1414,
+      "drawCount": 1416,
       "error": null
     },
     "unofficialBackup": {
@@ -24058,10 +24092,10 @@
     },
     "seed": {
       "ok": true,
-      "drawCount": 1413
+      "drawCount": 1414
     },
     "merged": {
-      "totalDrawCount": 1414
+      "totalDrawCount": 1416
     }
   }
 }
