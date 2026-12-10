@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T11:59:38.439Z",
+  "generatedAt": "2026-12-10T05:40:41.539Z",
   "marketId": "US",
   "gameId": "powerball",
   "year": "2021",
@@ -2098,24 +2098,24 @@
       "verificationStatus": "official"
     }
   ],
-  "verificationStatus": "official",
+  "verificationStatus": "official_with_unofficial_backup",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2034,
+      "drawCount": 2035,
       "error": null
     },
     "unofficialBackup": {
-      "ok": false,
-      "drawCount": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "drawCount": 10,
+      "error": null
     },
     "seed": {
       "ok": true,
-      "drawCount": 2031
+      "drawCount": 2034
     },
     "merged": {
-      "totalDrawCount": 2034
+      "totalDrawCount": 2036
     }
   }
 }

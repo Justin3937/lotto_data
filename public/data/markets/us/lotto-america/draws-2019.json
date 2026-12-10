@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T11:59:38.439Z",
+  "generatedAt": "2026-12-10T05:40:41.539Z",
   "marketId": "US",
   "gameId": "lotto_america",
   "year": "2019",
@@ -1779,20 +1779,20 @@
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 1175,
+      "drawCount": 1177,
       "error": null
     },
     "unofficialBackup": {
-      "ok": false,
-      "drawCount": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "drawCount": 10,
+      "error": null
     },
     "seed": {
       "ok": true,
-      "drawCount": 1174
+      "drawCount": 1175
     },
     "merged": {
-      "totalDrawCount": 1175
+      "totalDrawCount": 1177
     }
   }
 }
