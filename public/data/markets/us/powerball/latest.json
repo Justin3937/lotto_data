@@ -1,43 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T09:38:47.637Z",
+  "generatedAt": "2026-12-15T13:53:11.767Z",
   "marketId": "US",
   "gameId": "powerball",
   "latestDraw": {
-    "drawId": "2026-12-12",
-    "drawDate": "2026-12-12",
+    "drawId": "2026-12-14",
+    "drawDate": "2026-12-14",
     "numbers": [
-      19,
-      33,
-      51,
-      54,
-      55
+      1,
+      2,
+      49,
+      55,
+      56
     ],
-    "specialNumber": 25,
+    "specialNumber": 11,
     "specialNumbers": [
-      25
+      11
     ],
     "status": "official",
     "verificationStatus": "official"
   },
   "recentDraws": [
-    {
-      "drawId": "2026-10-28",
-      "drawDate": "2026-10-28",
-      "numbers": [
-        11,
-        13,
-        16,
-        47,
-        60
-      ],
-      "specialNumber": 13,
-      "specialNumbers": [
-        13
-      ],
-      "status": "official",
-      "verificationStatus": "official"
-    },
     {
       "drawId": "2026-10-31",
       "drawDate": "2026-10-31",
@@ -360,26 +343,43 @@
       ],
       "status": "official",
       "verificationStatus": "official"
+    },
+    {
+      "drawId": "2026-12-14",
+      "drawDate": "2026-12-14",
+      "numbers": [
+        1,
+        2,
+        49,
+        55,
+        56
+      ],
+      "specialNumber": 11,
+      "specialNumbers": [
+        11
+      ],
+      "status": "official",
+      "verificationStatus": "official"
     }
   ],
   "verificationStatus": "official",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2037,
+      "drawCount": 2038,
       "error": null
     },
     "unofficialBackup": {
-      "ok": false,
-      "drawCount": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "drawCount": 10,
+      "error": null
     },
     "seed": {
       "ok": true,
-      "drawCount": 2036
+      "drawCount": 2037
     },
     "merged": {
-      "totalDrawCount": 2037
+      "totalDrawCount": 2038
     }
   }
 }

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T09:38:47.637Z",
+  "generatedAt": "2026-12-15T13:53:11.767Z",
   "marketId": "US",
   "gameId": "powerball",
-  "totalDrawCount": 2037,
-  "latestDrawId": "2026-12-12",
-  "latestDrawDate": "2026-12-12",
+  "totalDrawCount": 2038,
+  "latestDrawId": "2026-12-14",
+  "latestDrawDate": "2026-12-14",
   "years": [
     {
       "year": "2010",
@@ -121,9 +121,9 @@
     },
     {
       "year": "2026",
-      "drawCount": 148,
+      "drawCount": 149,
       "firstDrawDate": "2026-01-03",
-      "latestDrawDate": "2026-12-12",
+      "latestDrawDate": "2026-12-14",
       "path": "markets/us/powerball/draws-2026.json"
     }
   ],
@@ -131,20 +131,20 @@
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2037,
+      "drawCount": 2038,
       "error": null
     },
     "unofficialBackup": {
-      "ok": false,
-      "drawCount": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "drawCount": 10,
+      "error": null
     },
     "seed": {
       "ok": true,
-      "drawCount": 2036
+      "drawCount": 2037
     },
     "merged": {
-      "totalDrawCount": 2037
+      "totalDrawCount": 2038
     }
   }
 }
