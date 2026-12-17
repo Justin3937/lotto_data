@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T05:45:58.402Z",
+  "generatedAt": "2026-12-17T12:56:35.171Z",
   "marketId": "US",
   "gameId": "lotto_america",
   "year": "2025",
@@ -2684,13 +2684,13 @@
       "error": null
     },
     "unofficialBackup": {
-      "ok": true,
-      "drawCount": 10,
-      "error": null
+      "ok": false,
+      "drawCount": 0,
+      "error": "fetch failed"
     },
     "seed": {
       "ok": true,
-      "drawCount": 1178
+      "drawCount": 1180
     },
     "merged": {
       "totalDrawCount": 1180
