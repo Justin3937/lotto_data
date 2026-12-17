@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:56:35.171Z",
+  "generatedAt": "2026-12-17T18:24:51.045Z",
   "marketId": "JP",
   "gameId": "loto6_jp",
   "year": "2021",
@@ -1893,7 +1893,7 @@
     },
     "seed": {
       "ok": true,
-      "drawCount": 2161
+      "drawCount": 2164
     },
     "merged": {
       "totalDrawCount": 2164
