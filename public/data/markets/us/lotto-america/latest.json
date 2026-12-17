@@ -1,60 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T09:38:47.637Z",
+  "generatedAt": "2026-12-17T05:45:58.402Z",
   "marketId": "US",
   "gameId": "lotto_america",
   "latestDraw": {
-    "drawId": "2026-12-12",
-    "drawDate": "2026-12-12",
+    "drawId": "2026-12-16",
+    "drawDate": "2026-12-16",
     "numbers": [
+      14,
       15,
-      26,
-      44,
-      46,
-      50
+      25,
+      33,
+      39
     ],
-    "specialNumber": 6,
+    "specialNumber": 5,
     "specialNumbers": [
-      6
+      5
     ],
     "status": "official",
     "verificationStatus": "official"
   },
   "recentDraws": [
-    {
-      "drawId": "2026-10-28",
-      "drawDate": "2026-10-28",
-      "numbers": [
-        3,
-        14,
-        15,
-        33,
-        43
-      ],
-      "specialNumber": 8,
-      "specialNumbers": [
-        8
-      ],
-      "status": "official",
-      "verificationStatus": "official"
-    },
-    {
-      "drawId": "2026-10-31",
-      "drawDate": "2026-10-31",
-      "numbers": [
-        2,
-        11,
-        23,
-        35,
-        42
-      ],
-      "specialNumber": 6,
-      "specialNumbers": [
-        6
-      ],
-      "status": "official",
-      "verificationStatus": "official"
-    },
     {
       "drawId": "2026-11-02",
       "drawDate": "2026-11-02",
@@ -360,26 +326,60 @@
       ],
       "status": "official",
       "verificationStatus": "official"
+    },
+    {
+      "drawId": "2026-12-14",
+      "drawDate": "2026-12-14",
+      "numbers": [
+        16,
+        29,
+        46,
+        47,
+        52
+      ],
+      "specialNumber": 5,
+      "specialNumbers": [
+        5
+      ],
+      "status": "official",
+      "verificationStatus": "official"
+    },
+    {
+      "drawId": "2026-12-16",
+      "drawDate": "2026-12-16",
+      "numbers": [
+        14,
+        15,
+        25,
+        33,
+        39
+      ],
+      "specialNumber": 5,
+      "specialNumbers": [
+        5
+      ],
+      "status": "official",
+      "verificationStatus": "official"
     }
   ],
   "verificationStatus": "official",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 1178,
+      "drawCount": 1180,
       "error": null
     },
     "unofficialBackup": {
-      "ok": false,
-      "drawCount": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "drawCount": 10,
+      "error": null
     },
     "seed": {
       "ok": true,
-      "drawCount": 1177
+      "drawCount": 1178
     },
     "merged": {
-      "totalDrawCount": 1178
+      "totalDrawCount": 1180
     }
   }
 }
