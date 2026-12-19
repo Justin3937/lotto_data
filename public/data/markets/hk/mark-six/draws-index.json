@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:47:28.691Z",
+  "generatedAt": "2026-12-19T15:53:30.203Z",
   "marketId": "HK",
   "gameId": "mark_six",
-  "totalDrawCount": 4421,
-  "latestDrawId": "2026133N",
-  "latestDrawDate": "2026-12-17",
+  "totalDrawCount": 4422,
+  "latestDrawId": "2026134N",
+  "latestDrawDate": "2026-12-19",
   "years": [
     {
       "year": "1993",
@@ -240,9 +240,9 @@
     },
     {
       "year": "2026",
-      "drawCount": 133,
+      "drawCount": 134,
       "firstDrawDate": "2026-01-03",
-      "latestDrawDate": "2026-12-17",
+      "latestDrawDate": "2026-12-19",
       "path": "markets/hk/mark-six/draws-2026.json"
     }
   ],
@@ -250,7 +250,7 @@
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 133,
+      "drawCount": 134,
       "error": null
     },
     "unofficialBackup": {
@@ -263,7 +263,7 @@
       "drawCount": 4421
     },
     "merged": {
-      "totalDrawCount": 4421
+      "totalDrawCount": 4422
     }
   }
 }
