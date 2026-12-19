@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:03:26.986Z",
+  "generatedAt": "2026-12-19T10:43:54.040Z",
   "marketId": "US",
   "gameId": "mega_millions",
   "year": "2008",
@@ -1792,11 +1792,11 @@
       "verificationStatus": "official"
     }
   ],
-  "verificationStatus": "official_with_unofficial_backup",
+  "verificationStatus": "official",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2566,
+      "drawCount": 2567,
       "error": null
     },
     "unofficialBackup": {
@@ -1806,7 +1806,7 @@
     },
     "seed": {
       "ok": true,
-      "drawCount": 2565
+      "drawCount": 2567
     },
     "merged": {
       "totalDrawCount": 2567
