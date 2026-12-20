@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:56:35.171Z",
+  "generatedAt": "2026-12-20T08:02:01.291Z",
   "marketId": "US",
   "gameId": "lotto_america",
   "year": "2026",
-  "drawCount": 150,
+  "drawCount": 151,
   "draws": [
     {
       "drawId": "2026-01-03",
@@ -2555,13 +2555,30 @@
       ],
       "status": "official",
       "verificationStatus": "official"
+    },
+    {
+      "drawId": "2026-12-19",
+      "drawDate": "2026-12-19",
+      "numbers": [
+        8,
+        18,
+        27,
+        42,
+        50
+      ],
+      "specialNumber": 1,
+      "specialNumbers": [
+        1
+      ],
+      "status": "official",
+      "verificationStatus": "official"
     }
   ],
   "verificationStatus": "official",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 1180,
+      "drawCount": 1181,
       "error": null
     },
     "unofficialBackup": {
@@ -2574,7 +2591,7 @@
       "drawCount": 1180
     },
     "merged": {
-      "totalDrawCount": 1180
+      "totalDrawCount": 1181
     }
   }
 }
