@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T18:24:51.045Z",
+  "generatedAt": "2026-12-21T15:04:14.171Z",
   "marketId": "JP",
   "gameId": "loto6_jp",
   "year": "2013",
@@ -1865,7 +1865,7 @@
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2164,
+      "drawCount": 2165,
       "error": null
     },
     "unofficialBackup": {
@@ -1878,7 +1878,7 @@
       "drawCount": 2164
     },
     "merged": {
-      "totalDrawCount": 2164
+      "totalDrawCount": 2165
     }
   }
 }
