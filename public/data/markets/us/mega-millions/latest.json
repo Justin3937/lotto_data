@@ -1,43 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T05:55:37.509Z",
+  "generatedAt": "2026-12-23T13:41:01.694Z",
   "marketId": "US",
   "gameId": "mega_millions",
   "latestDraw": {
-    "drawId": "2026-12-18",
-    "drawDate": "2026-12-18",
+    "drawId": "2026-12-22",
+    "drawDate": "2026-12-22",
     "numbers": [
+      13,
       17,
-      48,
-      50,
-      55,
-      70
+      20,
+      32,
+      50
     ],
-    "specialNumber": 13,
+    "specialNumber": 20,
     "specialNumbers": [
-      13
+      20
     ],
     "status": "official",
     "verificationStatus": "official"
   },
   "recentDraws": [
-    {
-      "drawId": "2026-10-13",
-      "drawDate": "2026-10-13",
-      "numbers": [
-        11,
-        12,
-        15,
-        40,
-        66
-      ],
-      "specialNumber": 17,
-      "specialNumbers": [
-        17
-      ],
-      "status": "official",
-      "verificationStatus": "official"
-    },
     {
       "drawId": "2026-10-16",
       "drawDate": "2026-10-16",
@@ -360,13 +343,30 @@
       ],
       "status": "official",
       "verificationStatus": "official"
+    },
+    {
+      "drawId": "2026-12-22",
+      "drawDate": "2026-12-22",
+      "numbers": [
+        13,
+        17,
+        20,
+        32,
+        50
+      ],
+      "specialNumber": 20,
+      "specialNumbers": [
+        20
+      ],
+      "status": "official",
+      "verificationStatus": "official"
     }
   ],
   "verificationStatus": "official",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2567,
+      "drawCount": 2568,
       "error": null
     },
     "unofficialBackup": {
@@ -379,7 +379,7 @@
       "drawCount": 2567
     },
     "merged": {
-      "totalDrawCount": 2567
+      "totalDrawCount": 2568
     }
   }
 }

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T05:55:37.509Z",
+  "generatedAt": "2026-12-23T13:41:01.694Z",
   "marketId": "US",
   "gameId": "mega_millions",
-  "totalDrawCount": 2567,
+  "totalDrawCount": 2568,
   "draws": [
     {
       "drawId": "2002-05-17",
@@ -43643,13 +43643,30 @@
       ],
       "status": "official",
       "verificationStatus": "official"
+    },
+    {
+      "drawId": "2026-12-22",
+      "drawDate": "2026-12-22",
+      "numbers": [
+        13,
+        17,
+        20,
+        32,
+        50
+      ],
+      "specialNumber": 20,
+      "specialNumbers": [
+        20
+      ],
+      "status": "official",
+      "verificationStatus": "official"
     }
   ],
   "verificationStatus": "official",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2567,
+      "drawCount": 2568,
       "error": null
     },
     "unofficialBackup": {
@@ -43662,7 +43679,7 @@
       "drawCount": 2567
     },
     "merged": {
-      "totalDrawCount": 2567
+      "totalDrawCount": 2568
     }
   }
 }

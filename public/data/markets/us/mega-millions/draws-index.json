@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T05:55:37.509Z",
+  "generatedAt": "2026-12-23T13:41:01.694Z",
   "marketId": "US",
   "gameId": "mega_millions",
-  "totalDrawCount": 2567,
-  "latestDrawId": "2026-12-18",
-  "latestDrawDate": "2026-12-18",
+  "totalDrawCount": 2568,
+  "latestDrawId": "2026-12-22",
+  "latestDrawDate": "2026-12-22",
   "years": [
     {
       "year": "2002",
@@ -177,9 +177,9 @@
     },
     {
       "year": "2026",
-      "drawCount": 101,
+      "drawCount": 102,
       "firstDrawDate": "2026-01-02",
-      "latestDrawDate": "2026-12-18",
+      "latestDrawDate": "2026-12-22",
       "path": "markets/us/mega-millions/draws-2026.json"
     }
   ],
@@ -187,7 +187,7 @@
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2567,
+      "drawCount": 2568,
       "error": null
     },
     "unofficialBackup": {
@@ -200,7 +200,7 @@
       "drawCount": 2567
     },
     "merged": {
-      "totalDrawCount": 2567
+      "totalDrawCount": 2568
     }
   }
 }

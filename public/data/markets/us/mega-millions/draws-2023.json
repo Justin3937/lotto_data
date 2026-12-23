@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T05:55:37.509Z",
+  "generatedAt": "2026-12-23T13:41:01.694Z",
   "marketId": "US",
   "gameId": "mega_millions",
   "year": "2023",
@@ -1779,7 +1779,7 @@
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2567,
+      "drawCount": 2568,
       "error": null
     },
     "unofficialBackup": {
@@ -1792,7 +1792,7 @@
       "drawCount": 2567
     },
     "merged": {
-      "totalDrawCount": 2567
+      "totalDrawCount": 2568
     }
   }
 }
