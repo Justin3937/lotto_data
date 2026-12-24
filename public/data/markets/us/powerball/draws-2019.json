@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T06:10:41.638Z",
+  "generatedAt": "2026-12-24T13:45:48.803Z",
   "marketId": "US",
   "gameId": "powerball",
   "year": "2019",
@@ -1775,21 +1775,21 @@
       "verificationStatus": "official"
     }
   ],
-  "verificationStatus": "official_with_unofficial_backup",
+  "verificationStatus": "official",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2041,
+      "drawCount": 2042,
       "error": null
     },
     "unofficialBackup": {
-      "ok": true,
-      "drawCount": 10,
-      "error": null
+      "ok": false,
+      "drawCount": 0,
+      "error": "fetch failed"
     },
     "seed": {
       "ok": true,
-      "drawCount": 2041
+      "drawCount": 2042
     },
     "merged": {
       "totalDrawCount": 2042

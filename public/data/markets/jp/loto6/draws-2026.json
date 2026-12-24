@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:04:14.171Z",
+  "generatedAt": "2026-12-24T13:45:48.803Z",
   "marketId": "JP",
   "gameId": "loto6_jp",
   "year": "2026",
-  "drawCount": 101,
+  "drawCount": 102,
   "draws": [
     {
       "drawId": "2065",
@@ -1823,13 +1823,31 @@
       ],
       "status": "official",
       "verificationStatus": "official"
+    },
+    {
+      "drawId": "2166",
+      "drawDate": "2026-12-24",
+      "numbers": [
+        11,
+        21,
+        22,
+        38,
+        41,
+        43
+      ],
+      "specialNumber": 39,
+      "specialNumbers": [
+        39
+      ],
+      "status": "official",
+      "verificationStatus": "official"
     }
   ],
   "verificationStatus": "official",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2165,
+      "drawCount": 2166,
       "error": null
     },
     "unofficialBackup": {
@@ -1839,10 +1857,10 @@
     },
     "seed": {
       "ok": true,
-      "drawCount": 2164
+      "drawCount": 2165
     },
     "merged": {
-      "totalDrawCount": 2165
+      "totalDrawCount": 2166
     }
   }
 }
