@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T11:29:59.501Z",
+  "generatedAt": "2026-12-24T06:10:41.638Z",
   "marketId": "US",
   "gameId": "lotto_america",
-  "totalDrawCount": 1182,
-  "latestDrawId": "2026-12-21",
-  "latestDrawDate": "2026-12-21",
+  "totalDrawCount": 1183,
+  "latestDrawId": "2026-12-23",
+  "latestDrawDate": "2026-12-23",
   "years": [
     {
       "year": "2017",
@@ -72,9 +72,9 @@
     },
     {
       "year": "2026",
-      "drawCount": 152,
+      "drawCount": 153,
       "firstDrawDate": "2026-01-03",
-      "latestDrawDate": "2026-12-21",
+      "latestDrawDate": "2026-12-23",
       "path": "markets/us/lotto-america/draws-2026.json"
     }
   ],
@@ -82,20 +82,20 @@
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 1182,
+      "drawCount": 1183,
       "error": null
     },
     "unofficialBackup": {
-      "ok": false,
-      "drawCount": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "drawCount": 10,
+      "error": null
     },
     "seed": {
       "ok": true,
-      "drawCount": 1181
+      "drawCount": 1182
     },
     "merged": {
-      "totalDrawCount": 1182
+      "totalDrawCount": 1183
     }
   }
 }

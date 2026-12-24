@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T11:29:59.501Z",
+  "generatedAt": "2026-12-24T06:10:41.638Z",
   "marketId": "US",
   "gameId": "powerball",
-  "totalDrawCount": 2041,
+  "totalDrawCount": 2042,
   "draws": [
     {
       "drawId": "2010-02-03",
@@ -34701,9 +34701,27 @@
       ],
       "status": "official",
       "verificationStatus": "official"
+    },
+    {
+      "drawId": "2026-12-23",
+      "drawDate": "2026-12-23",
+      "numbers": [
+        31,
+        41,
+        46,
+        55,
+        64
+      ],
+      "specialNumber": 19,
+      "specialNumbers": [
+        19
+      ],
+      "status": "unofficial_backup",
+      "verificationStatus": "unofficial_backup_unverified",
+      "sourceName": "lotto.net"
     }
   ],
-  "verificationStatus": "official",
+  "verificationStatus": "official_with_unofficial_backup",
   "sourceSummary": {
     "official": {
       "ok": true,
@@ -34711,16 +34729,16 @@
       "error": null
     },
     "unofficialBackup": {
-      "ok": false,
-      "drawCount": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "drawCount": 10,
+      "error": null
     },
     "seed": {
       "ok": true,
-      "drawCount": 2039
+      "drawCount": 2041
     },
     "merged": {
-      "totalDrawCount": 2041
+      "totalDrawCount": 2042
     }
   }
 }
