@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T05:47:19.856Z",
+  "generatedAt": "2026-12-26T12:55:54.732Z",
   "marketId": "US",
   "gameId": "mega_millions",
   "year": "2023",
@@ -1775,11 +1775,11 @@
       "verificationStatus": "official"
     }
   ],
-  "verificationStatus": "official_with_unofficial_backup",
+  "verificationStatus": "official",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2568,
+      "drawCount": 2569,
       "error": null
     },
     "unofficialBackup": {
@@ -1789,7 +1789,7 @@
     },
     "seed": {
       "ok": true,
-      "drawCount": 2568
+      "drawCount": 2569
     },
     "merged": {
       "totalDrawCount": 2569
