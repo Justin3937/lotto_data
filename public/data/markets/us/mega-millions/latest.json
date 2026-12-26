@@ -1,43 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:41:01.694Z",
+  "generatedAt": "2026-12-26T05:47:19.856Z",
   "marketId": "US",
   "gameId": "mega_millions",
   "latestDraw": {
-    "drawId": "2026-12-22",
-    "drawDate": "2026-12-22",
+    "drawId": "2026-12-25",
+    "drawDate": "2026-12-25",
     "numbers": [
-      13,
-      17,
-      20,
-      32,
-      50
+      3,
+      18,
+      30,
+      42,
+      65
     ],
-    "specialNumber": 20,
+    "specialNumber": 6,
     "specialNumbers": [
-      20
+      6
     ],
-    "status": "official",
-    "verificationStatus": "official"
+    "status": "unofficial_backup",
+    "verificationStatus": "unofficial_backup_unverified",
+    "sourceName": "lotto.net"
   },
   "recentDraws": [
-    {
-      "drawId": "2026-10-16",
-      "drawDate": "2026-10-16",
-      "numbers": [
-        2,
-        15,
-        31,
-        41,
-        68
-      ],
-      "specialNumber": 11,
-      "specialNumbers": [
-        11
-      ],
-      "status": "official",
-      "verificationStatus": "official"
-    },
     {
       "drawId": "2026-10-20",
       "drawDate": "2026-10-20",
@@ -360,9 +344,27 @@
       ],
       "status": "official",
       "verificationStatus": "official"
+    },
+    {
+      "drawId": "2026-12-25",
+      "drawDate": "2026-12-25",
+      "numbers": [
+        3,
+        18,
+        30,
+        42,
+        65
+      ],
+      "specialNumber": 6,
+      "specialNumbers": [
+        6
+      ],
+      "status": "unofficial_backup",
+      "verificationStatus": "unofficial_backup_unverified",
+      "sourceName": "lotto.net"
     }
   ],
-  "verificationStatus": "official",
+  "verificationStatus": "official_with_unofficial_backup",
   "sourceSummary": {
     "official": {
       "ok": true,
@@ -370,16 +372,16 @@
       "error": null
     },
     "unofficialBackup": {
-      "ok": false,
-      "drawCount": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "drawCount": 10,
+      "error": null
     },
     "seed": {
       "ok": true,
-      "drawCount": 2567
+      "drawCount": 2568
     },
     "merged": {
-      "totalDrawCount": 2568
+      "totalDrawCount": 2569
     }
   }
 }
