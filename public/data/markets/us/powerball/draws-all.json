@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:45:48.803Z",
+  "generatedAt": "2026-12-27T08:45:59.216Z",
   "marketId": "US",
   "gameId": "powerball",
-  "totalDrawCount": 2042,
+  "totalDrawCount": 2043,
   "draws": [
     {
       "drawId": "2010-02-03",
@@ -34718,26 +34718,43 @@
       ],
       "status": "official",
       "verificationStatus": "official"
+    },
+    {
+      "drawId": "2026-12-26",
+      "drawDate": "2026-12-26",
+      "numbers": [
+        27,
+        40,
+        52,
+        65,
+        66
+      ],
+      "specialNumber": 3,
+      "specialNumbers": [
+        3
+      ],
+      "status": "official",
+      "verificationStatus": "official"
     }
   ],
   "verificationStatus": "official",
   "sourceSummary": {
     "official": {
       "ok": true,
-      "drawCount": 2042,
+      "drawCount": 2043,
       "error": null
     },
     "unofficialBackup": {
-      "ok": false,
-      "drawCount": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "drawCount": 10,
+      "error": null
     },
     "seed": {
       "ok": true,
       "drawCount": 2042
     },
     "merged": {
-      "totalDrawCount": 2042
+      "totalDrawCount": 2043
     }
   }
 }
